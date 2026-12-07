@@ -1,132 +1,70 @@
-
-
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova AI - Smart Chatbot</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <nav>
-        <h2>Portfolio.</h2>
-        <div>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-        </div>
-    </nav>
+    <div class="chat-container">
 
-    <section id="home" class="hero">
-        <p>Hello, I'm</p>
-        <h1>NAVIN KUMAR</h1>
-        <h2>AI & Data Science Student</h2>
-        <p>
-            Exploring SaaS and Engineering
-            at Wildarion.
-        </p>
-        <button id="projectBtn">
-            View My Projects
-        </button>
-    </section>
-
-    <section id="about">
-        <h2>About Me</h2>
-        <p>
-            I am an AI and Data Science student
-            interested in programming, software
-            development and artificial intelligence.
-            I am learning SaaS and Engineering
-            through my internship at Wildarion.
-        </p>
-    </section>
-
-    <section id="skills">
-        <h2>Technical Skills</h2>
-        <div class="skills-grid">
-            <div>Python</div>
-            <div>Java</div>
-            <div>SQL</div>
-            <div>C++</div>
-        </div>
-    </section>
-
-    <section id="projects">
-        <h2>My Projects</h2>
-
-        <div class="project-grid">
-<div class="project-card">
-    <h3>TaskFlow Dashboard</h3>
-    <p>Completed Project</p>
-    <p>A smart project management dashboard
-       using HTML, CSS and JavaScript.</p>
-
-    <a href="https://snavinkumar102008-ctrl.github.io/week-03-project-/"
-       target="_blank" rel="noopener">
-       View Live Project
-    </a>
-
-    <br>
-
-    <a href="https://github.com/snavinkumar102008-ctrl/week-03-project-"
-       target="_blank" rel="noopener">
-       View Source Code
-    </a>
-</div>
-            <div class="project-card">
-                <h3>AI Chatbot</h3>
-                <p>Planned Project</p>
-                <p>A chatbot using Python and AI.</p>
+        <header class="chat-header">
+            <div class="brand">
+                <div class="logo">✦</div>
+                <div>
+                    <h1>Nova AI</h1>
+                    <p class="status">● Online</p>
+                </div>
             </div>
 
-            <div class="project-card">
-    <h3>StudentHub - Student Management System</h3>
+            <button id="clearChat">Clear Chat</button>
+        </header>
 
-    <p>Completed Project</p>
+        <main class="chat-box" id="chatBox">
 
-    <p>A responsive student management dashboard
-       with CRUD operations, grade calculation,
-       search, filters and LocalStorage.</p>
-
-    <a href="https://snavinkumar102008-ctrl.github.io/student-management-system/"
-       target="_blank" rel="noopener">
-       View Live Project
-    </a>
-
-    <br>
-
-    <a href="https://github.com/snavinkumar102008-ctrl/student-management-system"
-       target="_blank" rel="noopener">
-       View Source Code
-    </a>
+            <div class="welcome">
+                <div class="welcome-logo">✦</div>
+                <h2>Welcome to Nova AI</h2>
+                <p>Your smart digital assistant</p>
             </div>
 
-            <div class="project-card">
-                <h3>Expense Tracker</h3>
-                <p>Planned Project</p>
-                <p>An expense tracking application using C++.</p>
+            <div class="message bot">
+                Hello! I'm Nova AI. How can I help you today?
             </div>
 
+        </main>
+
+        <div class="suggestions">
+            <button class="suggestion">Hello</button>
+            <button class="suggestion">What is AI?</button>
+            <button class="suggestion">Tell me a joke</button>
         </div>
-    </section>
 
-    <footer id="contact">
-        <h2>Contact Me</h2>
-        
-<a href="https://github.com/snavinkumar102008-ctrl"
-   target="_blank" rel="noopener noreferrer">
-    My GitHub Profile
-</a>
+        <form class="input-area" id="chatForm">
 
-        <p>&copy; 2026 NAVIN KUMAR</p>
-    </footer>
+            <input
+                type="text"
+                id="userInput"
+                placeholder="Type your message..."
+                autocomplete="off"
+                required
+            >
+
+            <button type="submit" id="sendBtn">
+                ➤
+            </button>
+
+        </form>
+
+        <footer>
+            Nova AI • Rule-based Chatbot
+        </footer>
+
+    </div>
 
     <script src="script.js"></script>
 
 </body>
 </html>
-
